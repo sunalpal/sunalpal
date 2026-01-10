@@ -52,10 +52,9 @@ Currently focused on improving my React skills and backend architecture.
 
 ---
 
-### 📊 GitHub Stats
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=sunalpal&show_icons=true&locale=en&layout=compact" />
-</p>
+### 🛠️ Current Focus
+Building projects that solve small but real problems.  
+Quality matters more to me than quantity.
 
 ---
 
